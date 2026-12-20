@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="assets/banner-pt.svg" alt="Euller Nogueira — AI Engineer" width="100%"/>
+<img src="assets/header-pt.svg" alt="Euller Nogueira — AI Engineer" width="100%"/>
 
 <br/>
 
