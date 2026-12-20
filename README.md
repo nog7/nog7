@@ -8,50 +8,42 @@
 
 <br/>
 
-[![Contato](https://img.shields.io/badge/Email-eullernog7%40gmail.com-1E293B?style=flat-square&logo=gmail&logoColor=white)](mailto:eullernog7@gmail.com)
+[![Email](https://img.shields.io/badge/Email-eullernog7%40gmail.com-1E293B?style=flat-square&logo=gmail&logoColor=white)](mailto:eullernog7@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-nog7-0F172A?style=flat-square&logo=github&logoColor=white)](https://github.com/nog7)
 
 </div>
 
 ---
 
-> [!IMPORTANT]
-> **Tese de engenharia — Avaliado antes de entrar em uso.**  
-> Nenhum repositório aqui é um *wrapper* de API. Todo projeto nasce com **suíte de avaliação offline (`eval/`)**, métricas reais medidas, testes automatizados no CI e modo local determinístico que roda em menos de 2 minutos — mantendo adaptadores prontos para **Vertex AI / Gemini**, **Azure OpenAI** e **BigQuery**.
+### Sobre
 
----
+Sou **Euller Nogueira**, engenheiro de IA e software com foco em tirar soluções de **inteligência artificial, dados e automação** do protótipo para a operação real.
 
-### Pilares de Atuação
+Trabalho no desenho e na implementação de ponta a ponta — desde a arquitetura de backend, bancos de dados e integrações até modelos de linguagem, busca inteligente, machine learning clássico, avaliação automatizada e deploy em nuvem.
 
-| 01 · IA Generativa & RAG | 02 · Agentes & Automação | 03 · Machine Learning |
-| :--- | :--- | :--- |
-| Busca híbrida (BM25 + vetorial + RRF), extração de PDFs multipágina, verificação determinística de citações e NL2SQL governado com auditoria numérica. | Runtimes de agentes com *tool calling*, motor explícito de regras, aprovação humana (*human-in-the-loop*), triagem documental por confiança e tracing OpenTelemetry. | Recomendação personalizada (filtragem colaborativa + *cold-start*), segmentação de catálogo/clientes (UMAP + HDBSCAN) e avaliação temporal sem *data leakage*. |
+### Com o que trabalho
 
----
+- **Sistemas de IA Aplicada:** aplicações com LLMs, busca híbrida (RAG), extração estruturada de documentos, agentes integrados a APIs e rotinas de avaliação para garantir confiabilidade em produção.
+- **Engenharia de Software & Backend:** APIs tipadas em Python e TypeScript, integrações com sistemas corporativos, observabilidade, testes automatizados e pipelines de CI/CD.
+- **Dados & Machine Learning:** modelagem analítica, SQL/Data Warehouses, modelos preditivos, recomendação e segmentação voltados a problemas reais de negócio.
 
-### Vitrine de Engenharia (Série Pública)
+### Principais Tecnologias
 
-| Projeto | Pilar | Destaque Técnico & Evidência | Status |
-| :--- | :--- | :--- | :---: |
-| [**`hybrid-rag-eval`**](https://github.com/nog7/hybrid-rag-eval) | RAG & Avaliação | SQLite FTS5 BM25 + Vetorial + RRF adaptativo em 14 docs de varejo · **`94.1%` R@3 · `0.919` MRR · `100%` citações válidas** | **Publicado** |
-| `support-agent-runtime` | Agentes & Regras | Tool calling + motor declarativo de políticas/HITL + tracing OpenTelemetry + Twilio/WhatsApp | Em breve |
-| `doc-triage-hitl` | Document AI | Extração estruturada + roteamento por limiar de confiança + curva cobertura × precisão | Em breve |
-| `nl2sql-governed` | NL2SQL & Dados | Camada semântica YAML + guardrail AST (`sqlglot` read-only) + DuckDB/BigQuery + auditoria numérica | Em breve |
-| `recsys-catalog-segments` | Machine Learning | Split temporal real, ALS/SVD vs popularidade (`NDCG@10`) + segmentação UMAP/HDBSCAN | Em breve |
-| `verified-bi-briefing` | Automação BI | Relatórios executivos automatizados com verificador numérico determinístico anti-alucinação | Em breve |
+<div align="left">
 
----
+![Python](https://img.shields.io/badge/Python-1E293B?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-1E293B?style=flat-square&logo=typescript&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-1E293B?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E293B?style=flat-square&logo=postgresql&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-1E293B?style=flat-square&logo=duckdb&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-1E293B?style=flat-square&logo=googlebigquery&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-1E293B?style=flat-square&logo=googlecloud&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-1E293B?style=flat-square&logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-1E293B?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1E293B?style=flat-square&logo=githubactions&logoColor=white)
 
-### Stack de Produção
-
-| Camada | Tecnologias |
-| :--- | :--- |
-| **IA, RAG & Avaliação** | Python 3.12+, Vertex AI / Gemini, Azure OpenAI, SQLite FTS5, `pypdf`, `sqlglot`, OpenTelemetry |
-| **Machine Learning & Dados** | DuckDB, BigQuery, `scikit-learn`, `implicit`, UMAP, HDBSCAN |
-| **Backend & Entrega** | FastAPI, Pydantic v2, Docker, Cloud Run / Jobs, GitHub Actions, Pytest, Ruff |
-
----
-
-<div align="center">
-<sub><strong>Euller Nogueira</strong> · AI Engineer · Consultoria e Engenharia de IA para operações B2B no Brasil e no exterior</sub>
 </div>
+
+---
+
+<sub>Os projetos públicos em destaque estão fixados logo abaixo. Fique à vontade para explorar o código ou entrar em contato por e-mail.</sub>
