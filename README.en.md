@@ -17,9 +17,9 @@
 
 ### About
 
-I'm **Euller Nogueira**, an AI and software engineer focused on taking **artificial intelligence, data, and automation** solutions from prototype to production.
+AI and software engineer focused on taking **artificial intelligence, data, and automation** solutions from prototype to production.
 
-I work end-to-end across backend architecture, databases, system integrations, LLM and search applications, classical machine learning, automated evaluation, and cloud deployment.
+Working end-to-end across backend architecture, databases, system integrations, LLM and search applications, classical machine learning, automated evaluation, and cloud deployment.
 
 ### What I work on
 

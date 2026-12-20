@@ -17,9 +17,9 @@
 
 ### Sobre
 
-Sou **Euller Nogueira**, engenheiro de IA e software com foco em tirar soluções de **inteligência artificial, dados e automação** do protótipo para a operação real.
+Engenheiro de IA e software com foco em tirar soluções de **inteligência artificial, dados e automação** do protótipo para a operação real.
 
-Trabalho no desenho e na implementação de ponta a ponta — desde a arquitetura de backend, bancos de dados e integrações até modelos de linguagem, busca inteligente, machine learning clássico, avaliação automatizada e deploy em nuvem.
+Atuo de ponta a ponta — da arquitetura de backend, bancos de dados e integrações até modelos de linguagem, busca inteligente, machine learning clássico, avaliação automatizada e deploy em nuvem.
 
 ### Com o que trabalho
 
